@@ -1,0 +1,14 @@
+DTL: it is a django template language which is used to create dynamic code inside the html file
+we can write python code inside the html file
+
+
+concepts which support DTL:
+printing the data
+conditional statements
+loop--for loop
+modules
+inheritance
+
+concept which does nt support:
+1. while loop,control statements, class and objects encapsulation,abstraction ect
+2. negative indexing wont support in DTL

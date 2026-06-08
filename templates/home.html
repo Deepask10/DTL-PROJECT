@@ -1,0 +1,45 @@
+{% load mathfilters %}
+<!--<!DOCTYPE html>-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>welcome to DTL class</h1>
+<h2>display the data</h2>
+<h4>printing x value is {{ x }}</h4>
+<h4>printing y value is {{ y }}</h4>
+
+<h2>operators</h2>
+<h4>sum of x and y is {{ x|add:y }}</h4>
+<h4>subtraction of {{ x }} is {{ y }} is {{ x|sub:y }}</h4>
+<h4>multiplication of {{ x }} and {{ y }} is {{ x|mul:y }}</h4>
+
+<h2>accessing data</h2>
+<h4>print all the name: {{ name }}</h4>
+<h4>print all the age: {{ age }}</h4>
+<h4>display length of a list is {{ name.0 }}</h4>
+<h4>print first name from list is {{ name.3 }}</h4>
+<h4>print 0 to 2nd index postion elements is {{ names|slice:"0:3" }}</h4>
+<h4>print alternate index postion elements is {{ name|slice:"-1:-4:-1" }}</h4>
+
+<h2>print student data</h2>
+<h4>student data is {{ student_data }}</h4>
+<h4>print first student name is {{ student_data.0.name }}</h4>
+<h4>print length of veena is {{ student_data.0.name|length }}</h4>
+{% comment %}
+<h4>{% lorem %}</h4>
+{% endcomment %}
+
+<h2>conditional statement</h2>
+
+{% if x == y %}
+    <h5>both are equal</h5>
+{% elif x > y %}
+    <h5>{{ x }} is bigger</h5>
+{% else %}
+    <h5>{{ y }} is bigger</h5>
+{% endif %}
+</body>
+</html>
